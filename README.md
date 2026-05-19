@@ -1,6 +1,6 @@
-# Institute of Sports Science Seminar Pages
+# Chair of Sports Analytics Website
 
-Static website for the seminar series at the **Institute of Sports Science, Saarland University**, built as a plain HTML + CSS site with no build step.
+Static website for the **Chair of Sports Analytics, Saarland University**, including the Reading Group, Open Colloquium, and Publications pages, built as a plain HTML + CSS site with no build step.
 
 ## Structure
 

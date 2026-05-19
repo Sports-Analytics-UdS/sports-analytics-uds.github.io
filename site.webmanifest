@@ -1,7 +1,7 @@
 {
-  "name": "Institute of Sports Science Seminar Series",
-  "short_name": "SWI Seminars",
-  "description": "Reading Group and Open Colloquium pages for the Institute of Sports Science at Saarland University.",
+  "name": "Chair of Sports Analytics",
+  "short_name": "Sports Analytics",
+  "description": "Website for the Chair of Sports Analytics at Saarland University, including Reading Group, Open Colloquium, and Publications.",
   "icons": [
     { "src": "assets/icons/seminars-favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
   ],

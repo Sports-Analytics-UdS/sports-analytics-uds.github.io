@@ -2,21 +2,235 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8" />
-<meta http-equiv="refresh" content="0; url=index.html" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Page Moved</title>
+<title>Publications — Chair of Sports Analytics</title>
+<meta name="description" content="Selected publications from the Chair of Sports Analytics at Saarland University." />
 <link rel="icon" href="assets/icons/seminars-favicon.svg" type="image/svg+xml" />
+<link rel="manifest" href="site.webmanifest" />
+<meta name="theme-color" content="#143d6b" />
 <link rel="stylesheet" href="css/style.css" />
 </head>
-<body class="redirect-body">
-<main class="redirect-card">
-  <p class="section-label">Page moved</p>
-  <h1>This section has been replaced.</h1>
-  <p>The seminar site now consists of two pages: Reading Group and Open Colloquium.</p>
-  <div class="redirect-actions">
-    <a class="button-link" href="index.html">Go to Reading Group</a>
-    <a class="button-link button-link-secondary" href="open-colloquium.html">Go to Open Colloquium</a>
+<body>
+
+<header class="site-header">
+  <div class="nav">
+    <a class="brand" href="index.html">
+      <img class="brand-logo" src="assets/icons/uds.png" alt="Universitat des Saarlandes" />
+      <span class="brand-copy">
+        <strong>Chair of Sports Analytics</strong>
+      </span>
+    </a>
+    <button type="button" class="menu-toggle" aria-label="Toggle menu" onclick="document.querySelector('.nav-links').classList.toggle('open')">Menu</button>
+    <ul class="nav-links">
+      <li><a href="index.html">Reading Group</a></li>
+      <li><a href="open-colloquium.html">Open Colloquium</a></li>
+      <li><a class="active" href="publications.html">Publications</a></li>
+    </ul>
   </div>
+</header>
+
+<main>
+  <section class="hero-panel hero-panel-publications">
+    <div class="hero-inner">
+      <p class="eyebrow">Chair of Sports Analytics</p>
+      <div class="title-row">
+        <div>
+          <h1>Publications</h1>
+        </div>
+        <div class="hero-badge">Filter by publication type and research keyword, then browse the list year by year.</div>
+      </div>
+      <p class="hero-lead">This page collects selected publications related to football analytics, sports AI, and adjacent work. The layout is designed for quick filtering and direct access to papers or videos.</p>
+      <div class="chip-row">
+        <span class="chip">Filter by type</span>
+        <span class="chip">Filter by keyword</span>
+        <span class="chip">Direct material links</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="publications-shell">
+    <aside class="publications-sidebar panel">
+      <div class="filter-block">
+        <p class="section-label">Filter</p>
+        <h2>Publication Type</h2>
+        <div class="filter-button-group" id="type-filters">
+          <button class="filter-button active" type="button" data-filter-group="type" data-filter-value="all">All <span class="filter-count"></span></button>
+          <button class="filter-button" type="button" data-filter-group="type" data-filter-value="journal">Journal <span class="filter-count"></span></button>
+          <button class="filter-button" type="button" data-filter-group="type" data-filter-value="conference">Conference <span class="filter-count"></span></button>
+          <button class="filter-button" type="button" data-filter-group="type" data-filter-value="workshop">Workshop <span class="filter-count"></span></button>
+          <button class="filter-button" type="button" data-filter-group="type" data-filter-value="phd-thesis">PhD thesis <span class="filter-count"></span></button>
+          <button class="filter-button" type="button" data-filter-group="type" data-filter-value="technical-report">Technical report <span class="filter-count"></span></button>
+          <button class="filter-button" type="button" data-filter-group="type" data-filter-value="book-chapter">Book chapter <span class="filter-count"></span></button>
+          <button class="filter-button" type="button" data-filter-group="type" data-filter-value="other">Other <span class="filter-count"></span></button>
+        </div>
+      </div>
+
+      <div class="filter-block">
+        <p class="section-label">Filter</p>
+        <h2>Keyword</h2>
+        <div class="filter-button-group" id="keyword-filters">
+          <button class="filter-button active" type="button" data-filter-group="keyword" data-filter-value="all">All <span class="filter-count"></span></button>
+          <button class="filter-button" type="button" data-filter-group="keyword" data-filter-value="football">Football <span class="filter-count"></span></button>
+          <button class="filter-button" type="button" data-filter-group="keyword" data-filter-value="tennis">Tennis <span class="filter-count"></span></button>
+          <button class="filter-button" type="button" data-filter-group="keyword" data-filter-value="golf">Golf <span class="filter-count"></span></button>
+          <button class="filter-button" type="button" data-filter-group="keyword" data-filter-value="others">Others <span class="filter-count"></span></button>
+        </div>
+      </div>
+    </aside>
+
+    <section class="publications-main">
+      <div class="publications-summary panel">
+        <p class="section-label">Overview</p>
+        <h2>Selected Research Output</h2>
+        <p id="publication-count">Showing 0 / 0 publications.</p>
+      </div>
+
+      <div class="publication-year-group" data-year-group>
+        <h3>2026</h3>
+        <article class="publication-card" data-publication data-type="conference" data-keywords="football" data-year="2026">
+          <div class="publication-topline">
+            <span class="publication-tag">Conference</span>
+            <span class="publication-keyword">Football</span>
+          </div>
+          <h4>Valuing La Pausa: Quantifying Optimal Pass Timing Beyond Speed</h4>
+          <p class="publication-authors">Lee, Minho; Jo, Geonhee; Hong, Miru; Bauer, Pascal; Ko, Sang-Ki</p>
+          <p class="publication-venue">MIT Sloan Sports Analytics Conference, 2026</p>
+          <div class="publication-links">
+            <a class="mini-link" href="https://cdn.prod.website-files.com/68d6be744d7efccc2207f571/699f0f2d98efaadb0003d3c8_Valuing%20La%20Pausa_%20Quantifying%20Optimal%20Pass%20Timing%20Beyond%20Speed.pdf" target="_blank" rel="noopener">Paper</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="publication-year-group" data-year-group>
+        <h3>2025</h3>
+        <article class="publication-card" data-publication data-type="conference" data-keywords="football" data-year="2025">
+          <div class="publication-topline">
+            <span class="publication-tag">Conference</span>
+            <span class="publication-keyword">Football</span>
+          </div>
+          <h4>Capturing Player Impact from Team Action Sequences—A GPT-Based Framework for Transfer Fit</h4>
+          <p class="publication-authors">Lee, Minho; Jo, Geonhee; Hong, Miru; So, Jae-hee; Bauer, Pascal; Ko, Sang-Ki</p>
+          <p class="publication-venue">Hudl Performance Insights 2025</p>
+          <div class="publication-links">
+            <a class="mini-link" href="https://www.hudl.com/en_gb/hudlproconference#s_1333078-r_6" target="_blank" rel="noopener">Paper</a>
+            <a class="mini-link mini-link-secondary" href="https://www.hudl.com/blog/hpi-25-minho-lee" target="_blank" rel="noopener">Video</a>
+          </div>
+        </article>
+
+        <article class="publication-card" data-publication data-type="conference" data-keywords="football" data-year="2025">
+          <div class="publication-topline">
+            <span class="publication-tag">Conference</span>
+            <span class="publication-keyword">Football</span>
+          </div>
+          <h4>Imputing Multi-Agent Trajectories from Event and Snapshot Data in Soccer</h4>
+          <p class="publication-authors">Jo, Geonhee; Hong, Miru; Choi, Han-Jun; Lee, Minho; Bauer, Pascal; Ko, Sang-Ki</p>
+          <p class="publication-venue">Proceedings of the 34th ACM International Conference on Information and Knowledge Management, 2025</p>
+          <div class="publication-links">
+            <a class="mini-link" href="https://dl.acm.org/doi/abs/10.1145/3746252.3760868" target="_blank" rel="noopener">Paper</a>
+          </div>
+        </article>
+
+        <article class="publication-card" data-publication data-type="workshop" data-keywords="football" data-year="2025">
+          <div class="publication-topline">
+            <span class="publication-tag">Workshop</span>
+            <span class="publication-keyword">Football</span>
+          </div>
+          <h4>Contextual Evaluation of Individual Contributions from Pressing Situations in Football</h4>
+          <p class="publication-authors">Lee, Minho; Jo, Geonhee; Hong, Miru; Bauer, Pascal; Ko, Sang-Ki</p>
+          <p class="publication-venue">ECML PKDD Workshop on Machine Learning and Data Mining for Sports Analytics, 2025</p>
+          <div class="publication-links">
+            <a class="mini-link" href="https://dtai.cs.kuleuven.be/events/MLSA25/papers/MLSA25_paper_248.pdf" target="_blank" rel="noopener">Paper</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </section>
 </main>
+
+<footer class="footer">
+  <p>Chair of Sports Analytics, Saarland University</p>
+  <p>&copy; <span id="year"></span> Seminar Series</p>
+</footer>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+
+const state = {
+  type: 'all',
+  keyword: 'all'
+};
+
+const publicationCards = Array.from(document.querySelectorAll('[data-publication]'));
+const yearGroups = Array.from(document.querySelectorAll('[data-year-group]'));
+const countNode = document.getElementById('publication-count');
+const filterButtons = Array.from(document.querySelectorAll('.filter-button'));
+
+function matchesFilter(card, group, value) {
+  if (value === 'all') {
+    return true;
+  }
+
+  if (group === 'type') {
+    return card.dataset.type === value;
+  }
+
+  if (group === 'keyword') {
+    return card.dataset.keywords.split(' ').includes(value);
+  }
+
+  return true;
+}
+
+function countFor(group, value) {
+  return publicationCards.filter(card => {
+    const otherGroup = group === 'type' ? 'keyword' : 'type';
+    return matchesFilter(card, group, value) && matchesFilter(card, otherGroup, state[otherGroup]);
+  }).length;
+}
+
+function updateCounts() {
+  filterButtons.forEach(button => {
+    const group = button.dataset.filterGroup;
+    const value = button.dataset.filterValue;
+    button.querySelector('.filter-count').textContent = `(${countFor(group, value)})`;
+  });
+}
+
+function applyFilters() {
+  let visibleCount = 0;
+
+  publicationCards.forEach(card => {
+    const visible = matchesFilter(card, 'type', state.type) && matchesFilter(card, 'keyword', state.keyword);
+    card.hidden = !visible;
+    if (visible) {
+      visibleCount += 1;
+    }
+  });
+
+  yearGroups.forEach(group => {
+    const visibleItems = group.querySelectorAll('[data-publication]:not([hidden])');
+    group.hidden = visibleItems.length === 0;
+  });
+
+  countNode.textContent = `Showing ${visibleCount} / ${publicationCards.length} publications.`;
+  updateCounts();
+}
+
+filterButtons.forEach(button => {
+  button.addEventListener('click', () => {
+    const group = button.dataset.filterGroup;
+    state[group] = button.dataset.filterValue;
+
+    filterButtons
+      .filter(candidate => candidate.dataset.filterGroup === group)
+      .forEach(candidate => candidate.classList.remove('active'));
+
+    button.classList.add('active');
+    applyFilters();
+  });
+});
+
+applyFilters();
+</script>
 </body>
 </html>
